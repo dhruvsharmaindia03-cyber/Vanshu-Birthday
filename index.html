@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Vanshu Baby 🎂💕</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #e8547a;
+    --blush: #f9b8c8;
+    --deep: #c0395c;
+    --petal: #fde8ef;
+    --gold: #f5c842;
+    --cream: #fff8f9;
+    --text-dark: #3a1a2e;
+    --purple: #b56fa8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    font-family: 'Quicksand', sans-serif;
+    color: var(--text-dark);
+    overflow-x: hidden;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23e8547a' d='M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z'/%3E%3C/svg%3E"), auto;
+  }
+
+  /* ---- FLOATING HEARTS BG ---- */
+  .hearts-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+  }
+  .heart-float {
+    position: absolute;
+    bottom: -60px;
+    font-size: 1.4rem;
+    animation: floatUp linear infinite;
+    opacity: 0;
+  }
+  @keyframes floatUp {
+    0%   { transform: translateY(0) rotate(-10deg); opacity: 0; }
+    10%  { opacity: 0.7; }
+    90%  { opacity: 0.4; }
+    100% { transform: translateY(-110vh) rotate(15deg); opacity: 0; }
+  }
+
+  /* ---- HERO ---- */
+  .hero {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(160deg, #fff0f5 0%, #fce4ec 40%, #f8bbd0 80%, #f48fb1 100%);
+    padding: 2rem 1rem 1rem;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 20% 20%, rgba(232,84,122,0.12) 0%, transparent 60%),
+      radial-gradient(circle at 80% 80%, rgba(181,111,168,0.12) 0%, transparent 60%);
+  }
+
+  /* confetti dots */
+  .hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle, rgba(232,84,122,0.25) 2px, transparent 2px),
+      radial-gradient(circle, rgba(245,200,66,0.2) 1.5px, transparent 1.5px),
+      radial-gradient(circle, rgba(181,111,168,0.2) 1px, transparent 1px);
+    background-size: 60px 60px, 45px 45px, 30px 30px;
+    background-position: 0 0, 20px 20px, 10px 30px;
+    pointer-events: none;
+  }
+
+  .birthday-badge {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(135deg, var(--rose), var(--purple));
+    color: white;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    padding: 0.4rem 2rem;
+    border-radius: 50px;
+    letter-spacing: 2px;
+    box-shadow: 0 4px 20px rgba(232,84,122,0.35);
+    margin-bottom: 1.2rem;
+    animation: pulse 2.5s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%,100% { box-shadow: 0 4px 20px rgba(232,84,122,0.35); transform: scale(1); }
+    50% { box-shadow: 0 6px 30px rgba(232,84,122,0.55); transform: scale(1.02); }
+  }
+
+  .hero-title {
+    position: relative;
+    z-index: 2;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2.8rem, 9vw, 6.5rem);
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.1;
+    background: linear-gradient(135deg, #c0395c 0%, #e8547a 40%, #b56fa8 80%, #c0395c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 2px 8px rgba(232,84,122,0.3));
+    animation: titleIn 1s cubic-bezier(0.34,1.56,0.64,1) both;
+  }
+  @keyframes titleIn {
+    from { opacity:0; transform: translateY(-40px) scale(0.8); }
+    to   { opacity:1; transform: translateY(0) scale(1); }
+  }
+
+  .hero-subtitle {
+    position: relative;
+    z-index: 2;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(1rem, 3vw, 1.6rem);
+    color: var(--deep);
+    margin-top: 0.4rem;
+    animation: fadeIn 1.2s 0.4s both;
+  }
+
+  .crown {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    animation: bounce 1.5s ease-in-out infinite, fadeIn 0.8s both;
+    display: block;
+    text-align: center;
+    margin-bottom: 0.3rem;
+  }
+  @keyframes bounce {
+    0%,100% { transform: translateY(0) rotate(-5deg); }
+    50% { transform: translateY(-10px) rotate(5deg); }
+  }
+
+  .scroll-hint {
+    position: relative;
+    z-index: 2;
+    margin-top: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    animation: fadeIn 1s 1.5s both;
+  }
+  .scroll-hint span {
+    font-size: 0.85rem;
+    color: var(--rose);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  .arrow-down {
+    width: 28px; height: 28px;
+    border-right: 3px solid var(--rose);
+    border-bottom: 3px solid var(--rose);
+    transform: rotate(45deg);
+    animation: arrowBounce 1.2s ease-in-out infinite;
+  }
+  @keyframes arrowBounce {
+    0%,100% { transform: rotate(45deg) translateY(0); opacity:1; }
+    50% { transform: rotate(45deg) translateY(6px); opacity:0.5; }
+  }
+
+  /* ---- COLLAGE ---- */
+  .section {
+    position: relative;
+    z-index: 1;
+    padding: 4rem 1rem;
+  }
+
+  .section-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    text-align: center;
+    color: var(--deep);
+    margin-bottom: 2.5rem;
+    position: relative;
+  }
+  .section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--rose), var(--purple));
+    margin: 0.5rem auto 0;
+    border-radius: 2px;
+  }
+
+  .collage-section {
+    background: linear-gradient(180deg, var(--cream) 0%, var(--petal) 100%);
+  }
+
+  /* Masonry-style collage */
+  .collage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+
+  .collage-item {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(192,57,92,0.15);
+    transition: transform 0.35s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.35s;
+    animation: fadeIn 0.6s both;
+    background: var(--blush);
+  }
+  .collage-item:nth-child(3n) { grid-row: span 2; }
+  .collage-item:nth-child(5n) { grid-column: span 2; }
+  .collage-item:hover {
+    transform: scale(1.04) rotate(-1deg);
+    box-shadow: 0 12px 40px rgba(192,57,92,0.3);
+    z-index: 5;
+  }
+  .collage-item img {
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+    object-fit: cover;
+    display: block;
+  }
+  .collage-item .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(192,57,92,0.5) 0%, transparent 50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 1rem;
+  }
+  .collage-item:hover .overlay { opacity: 1; }
+  .collage-item .overlay span {
+    font-size: 1.6rem;
+    animation: heartPop 0.3s ease;
+  }
+  @keyframes heartPop {
+    from { transform: scale(0); }
+    to { transform: scale(1); }
+  }
+
+  /* frame borders for some items */
+  .collage-item:nth-child(2n) {
+    border: 3px solid rgba(232,84,122,0.3);
+  }
+  .collage-item:nth-child(7n) {
+    border: 3px solid rgba(245,200,66,0.5);
+  }
+
+  /* ---- LETTER SECTION ---- */
+  .letter-section {
+    background: linear-gradient(160deg, #fce4ec 0%, #fff0f5 50%, #fce4ec 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .letter-section::before {
+    content: '💕';
+    position: absolute;
+    font-size: 15rem;
+    opacity: 0.04;
+    top: -3rem;
+    right: -3rem;
+    pointer-events: none;
+  }
+
+  .letter-card {
+    max-width: 780px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 24px;
+    padding: clamp(2rem, 5vw, 3.5rem);
+    box-shadow:
+      0 0 0 1px rgba(232,84,122,0.1),
+      0 20px 60px rgba(192,57,92,0.12),
+      0 4px 16px rgba(192,57,92,0.08);
+    position: relative;
+  }
+  .letter-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, var(--rose), var(--purple), var(--gold), var(--rose));
+    border-radius: 24px 24px 0 0;
+    background-size: 200% auto;
+    animation: shimmer 3s linear infinite;
+  }
+  @keyframes shimmer {
+    to { background-position: 200% center; }
+  }
+
+  .letter-header {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--deep);
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .letter-body {
+    font-family: 'Quicksand', sans-serif;
+    font-size: clamp(1rem, 2.5vw, 1.15rem);
+    line-height: 1.9;
+    color: #4a2040;
+    white-space: pre-line;
+  }
+
+  .letter-signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    color: var(--rose);
+    text-align: right;
+    margin-top: 2rem;
+  }
+
+  .heart-divider {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 1.5rem 0;
+    letter-spacing: 8px;
+    animation: heartbeat 1.5s ease-in-out infinite;
+  }
+  @keyframes heartbeat {
+    0%,100% { transform: scale(1); }
+    30% { transform: scale(1.15); }
+    60% { transform: scale(1.05); }
+  }
+
+  /* ---- WISHES SECTION ---- */
+  .wishes-section {
+    background: linear-gradient(135deg, #fff8f9 0%, #fce4ec 100%);
+  }
+
+  .wishes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .wish-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 24px rgba(192,57,92,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s;
+    border-bottom: 4px solid transparent;
+  }
+  .wish-card:nth-child(1) { border-bottom-color: var(--rose); }
+  .wish-card:nth-child(2) { border-bottom-color: var(--gold); }
+  .wish-card:nth-child(3) { border-bottom-color: var(--purple); }
+  .wish-card:nth-child(4) { border-bottom-color: #85d6c0; }
+  .wish-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(192,57,92,0.18); }
+
+  .wish-icon { font-size: 2.8rem; display: block; margin-bottom: 0.8rem; }
+  .wish-card h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.5rem;
+    color: var(--deep);
+    margin-bottom: 0.6rem;
+  }
+  .wish-card p {
+    font-size: 0.95rem;
+    color: #7a4060;
+    line-height: 1.6;
+  }
+
+  /* ---- BALLOON SECTION ---- */
+  .balloons-row {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin: 2rem auto;
+    max-width: 700px;
+  }
+  .balloon {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    display: inline-block;
+    animation: balloonFloat 3s ease-in-out infinite;
+  }
+  .balloon:nth-child(2) { animation-delay: 0.4s; }
+  .balloon:nth-child(3) { animation-delay: 0.8s; }
+  .balloon:nth-child(4) { animation-delay: 1.2s; }
+  .balloon:nth-child(5) { animation-delay: 1.6s; }
+  .balloon:nth-child(6) { animation-delay: 2.0s; }
+  @keyframes balloonFloat {
+    0%,100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-18px) rotate(3deg); }
+  }
+
+  /* ---- FOOTER ---- */
+  .footer {
+    background: linear-gradient(135deg, var(--deep), var(--purple));
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .footer::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 120%, rgba(255,255,255,0.1) 0%, transparent 60%);
+  }
+  .footer h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    margin-bottom: 1rem;
+    position: relative;
+  }
+  .footer p {
+    font-size: 1rem;
+    opacity: 0.85;
+    position: relative;
+    font-family: 'Quicksand', sans-serif;
+  }
+  .footer .big-heart {
+    font-size: clamp(3rem, 8vw, 5rem);
+    display: block;
+    margin: 1rem auto;
+    animation: heartbeat 1.5s ease-in-out infinite;
+    position: relative;
+  }
+
+  /* ---- ANIMATIONS ---- */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Staggered collage item animations */
+  .collage-item:nth-child(1)  { animation-delay: 0.05s; }
+  .collage-item:nth-child(2)  { animation-delay: 0.10s; }
+  .collage-item:nth-child(3)  { animation-delay: 0.15s; }
+  .collage-item:nth-child(4)  { animation-delay: 0.20s; }
+  .collage-item:nth-child(5)  { animation-delay: 0.25s; }
+  .collage-item:nth-child(6)  { animation-delay: 0.30s; }
+  .collage-item:nth-child(7)  { animation-delay: 0.35s; }
+  .collage-item:nth-child(8)  { animation-delay: 0.40s; }
+  .collage-item:nth-child(9)  { animation-delay: 0.45s; }
+  .collage-item:nth-child(10) { animation-delay: 0.50s; }
+  .collage-item:nth-child(11) { animation-delay: 0.55s; }
+  .collage-item:nth-child(12) { animation-delay: 0.60s; }
+  .collage-item:nth-child(13) { animation-delay: 0.65s; }
+  .collage-item:nth-child(14) { animation-delay: 0.70s; }
+  .collage-item:nth-child(15) { animation-delay: 0.75s; }
+  .collage-item:nth-child(16) { animation-delay: 0.80s; }
+  .collage-item:nth-child(17) { animation-delay: 0.85s; }
+  .collage-item:nth-child(18) { animation-delay: 0.90s; }
+  .collage-item:nth-child(19) { animation-delay: 0.95s; }
+  .collage-item:nth-child(20) { animation-delay: 1.00s; }
+  .collage-item:nth-child(21) { animation-delay: 1.05s; }
+  .collage-item:nth-child(22) { animation-delay: 1.10s; }
+  .collage-item:nth-child(23) { animation-delay: 1.15s; }
+  .collage-item:nth-child(24) { animation-delay: 1.20s; }
+  .collage-item:nth-child(25) { animation-delay: 1.25s; }
+  .collage-item:nth-child(26) { animation-delay: 1.30s; }
+  .collage-item:nth-child(27) { animation-delay: 1.35s; }
+  .collage-item:nth-child(28) { animation-delay: 1.40s; }
+  .collage-item:nth-child(29) { animation-delay: 1.45s; }
+
+  /* responsive */
+  @media (max-width: 600px) {
+    .collage-grid {
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      gap: 8px;
+    }
+    .collage-item:nth-child(5n) { grid-column: span 1; }
+    .collage-item:nth-child(3n) { grid-row: span 1; }
+  }
+
+  /* ---- NOTE STRIP ---- */
+  .note-strip {
+    background: linear-gradient(90deg, var(--rose), var(--purple), var(--rose));
+    background-size: 200% auto;
+    animation: shimmer 4s linear infinite;
+    color: white;
+    text-align: center;
+    padding: 0.8rem 1rem;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(1rem, 3vw, 1.4rem);
+    letter-spacing: 1px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(192,57,92,0.3);
+  }
+
+  /* image note */
+  .img-note {
+    max-width: 780px;
+    margin: 1.5rem auto 0;
+    background: rgba(232,84,122,0.08);
+    border: 1px dashed var(--rose);
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    font-size: 0.9rem;
+    color: var(--deep);
+    text-align: center;
+    line-height: 1.6;
+  }
+  .img-note strong { color: var(--rose); }
+</style>
+</head>
+<body>
+
+<!-- Floating hearts background -->
+<div class="hearts-bg" id="heartsContainer"></div>
+
+<!-- Sticky top strip -->
+<div class="note-strip">💕 Happy 21st Birthday Vanshu Baby 💕 You are so so loved 💕</div>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="crown">👑</span>
+  <div class="birthday-badge">✨ 21st Birthday ✨</div>
+  <h1 class="hero-title">Happy Birthday<br>Vanshu Baby</h1>
+  <p class="hero-subtitle">Today & every day, you are my everything 🌸</p>
+  <div class="scroll-hint">
+    <span>Scroll for love</span>
+    <div class="arrow-down"></div>
+  </div>
+</section>
+
+<!-- COLLAGE -->
+<section class="section collage-section">
+  <h2 class="section-title">Our Beautiful Memories 📸</h2>
+  <div class="collage-grid" id="collageGrid">
+    <!-- Photos injected by JS -->
+  </div>
+</section>
+
+<!-- LETTER -->
+<section class="section letter-section">
+  <h2 class="section-title">A Letter From My Heart 💌</h2>
+  <div class="letter-card">
+    <div class="letter-header">Dear Vanshu,</div>
+    <div class="heart-divider">❤️ 🧸 ❤️</div>
+    <div class="letter-body">Mera cutu aaj 21 ka hogya wooohooo 🎉🎊
+Mai bhut bhut bhut khush hu aapke liye….
+
+Aaj mere cutu ka birthday haii Hayeeeeeeee……. mera bacha bada hogya hehe 🥺
+
+Last year aap mere friend the (hehe 👀👀) or aaj aapka bf hu — and I hope husband bhi banu 👉🏻👈🏻
+
+I am really lucky ki aap mujhe mili 😘😘😘😘😘😘😘😘
+
+Yeh din aapka bhut special hai and mere liye bhi bhutttttt 💕
+
+Mai try karu ga isse acha birthday aapka kabhi nah bana ho 👉🏻👈🏻👉🏻👈🏻👉🏻👈🏻👉🏻👈🏻
+
+I make sure meri cutu hamasha khush rahe 🌸
+
+And ik this year mera Vanshu bhut kuch achieve karegi — mera cutu hai hi itna intelligent hehe 🌟
+
+I loveeeeeeeeee youuuu
+I loveeeeeeeeee youuuu
+I loveeeeeeeeee youuuuuuu
+sooooooo sooooooo soooo muchhhhhhhhhhhhhhhhh
+
+🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺</div>
+    <div class="heart-divider">💖 💖 💖</div>
+    <div class="letter-signature">Aapka Boyfriend Cutie hehe ❤️❤️❤️❤️❤️❤️</div>
+  </div>
+</section>
+
+<!-- BALLOONS + WISHES -->
+<section class="section wishes-section">
+  <h2 class="section-title">21 Reasons You're Amazing 🎈</h2>
+  <div class="balloons-row">
+    <span class="balloon">🎈</span>
+    <span class="balloon">🎀</span>
+    <span class="balloon">🎂</span>
+    <span class="balloon">✨</span>
+    <span class="balloon">💝</span>
+    <span class="balloon">🎈</span>
+  </div>
+  <div class="wishes-grid">
+    <div class="wish-card">
+      <span class="wish-icon">💫</span>
+      <h3>You Light Up My World</h3>
+      <p>Every single day you make everything brighter. My life is infinitely better with you in it.</p>
+    </div>
+    <div class="wish-card">
+      <span class="wish-icon">🌸</span>
+      <h3>Meri Cutu Intelligent</h3>
+      <p>You are so smart, so driven, and this year you are going to achieve EVERYTHING you set your heart on.</p>
+    </div>
+    <div class="wish-card">
+      <span class="wish-icon">💞</span>
+      <h3>From Friends to Forever</h3>
+      <p>Ek saal pehle sirf dost the — ab dekhlo, tum meri duniya ho. Yeh story toh abhi shuru hui hai 💕</p>
+    </div>
+    <div class="wish-card">
+      <span class="wish-icon">🌟</span>
+      <h3>My Biggest Wish</h3>
+      <p>I just want you to smile every day, feel loved always, and know that I am always in your corner, no matter what.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <h2>Happy 21st, Vanshu Baby 🎂</h2>
+  <span class="big-heart">❤️</span>
+  <p>Ab toh 21 ke ho gaye — aur main promise karta hoon, har birthday isse bhi special banaunga 👉🏻👈🏻</p>
+  <br>
+  <p style="font-family:'Dancing Script',cursive; font-size:1.6rem; margin-top:1rem;">
+    Love you to infinity and beyond 🌙✨
+  </p>
+</footer>
+
+<script>
+  // Google Drive file IDs extracted from user links
+  const driveIds = [
+    "10PFSizAa5bk1eaNPd8NlcJZotA2mt6Qe",
+    "11uYQsIYr_Rp8vdZDhiPMHv9atdMhU9oe",
+    "122VdAI70ocUUJ3bIA1nZ2WZmYrEtKk1h",
+    "141B4_4YjqN46tw2QTo495QdDjtYIpH-l",
+    "14wsQixk9r1RTP8PUHgVWStKMIhUzXeGH",
+    "17QMihXdnwH6jN-kUvuaUFFrS1qcuNCwa",
+    "18lNrDefA0Sp3LFCLrgTDyGBtvvPWMvA7",
+    "19hPMMVjFj3MYDJ-2AfY0tChrQD5IYYkX",
+    "1B_MiPmUqC5c-G6S2jY4gmasJHTRNYTDj",
+    "1HbZkW1bXMObDKXcheWMMlgtZhTaUm6MJ",
+    "1KODCXuf56SFFBGU433YRiB1UuwN9xvBL",
+    "1R9jPdPS7X4voCSPInjykEhc0Qle8PvF4",
+    "1TJHgm2VtRGKPLphlRBF1OXKTYS5loZmk",
+    "1U7P_S5GQe_xeVSQdrRw4O3qPNSoMMLW2",
+    "1W1BnUm_rymK09FXEb9K9XtIHiV_0C0hx",
+    "1Xkv1xU93vQlOhKm8Ad3UaZf1PBJRLh-n",
+    "1ZDWM0M2ZUYe-qZ6co7ystO8aXeFU906a",
+    "1aLS5ipG1WkS9R7jz98oE1WWfb-TD2VQd",
+    "1ceN_hO7TpOUN9UvLpTkBZ09-D2HJ0ea7",
+    "1eMjpXu1HUk0ZZCeXkB_iRebbUJ4paDMa",
+    "1gsxdJzSoUbGMBc3IySIOfJQlho3ug_kp",
+    "1hioEms3aZkL01tV8B_3i-iHI0Wpqe4qA",
+    "1kE6Rn4Wo02eSmgkT-MMqiBumlgbkUGD9",
+    "1qeogsIv3ZtSS9O2FLMxJce5BYv7Gv7dM",
+    "1ru4r7ricHrsoFErMfHtl6nIDtrLmm0M2",
+    "1sB1Hf8p6lZXHDIPvHxqySqqwDWkoK0Te",
+    "1uhdTut_hIR2pMet906uhuy2HqJLHHzYE",
+    "1xXdTureBQIxoP5Ijch2-jmJ0K4XezqfU",
+    "1yctSo4oQ443x1HyPBDtzFtJ7wTksen5Z"
+  ];
+
+  const grid = document.getElementById('collageGrid');
+  const hearts = ['💕','❤️','🌸','💖','✨','💗','🌷','💝'];
+
+  driveIds.forEach((id, i) => {
+    const item = document.createElement('div');
+    item.className = 'collage-item';
+
+    const img = document.createElement('img');
+    // Use Google Drive thumbnail/export URL
+    img.src = `https://drive.google.com/thumbnail?id=${id}&sz=w400`;
+    img.alt = `Memory ${i + 1}`;
+    img.loading = 'lazy';
+
+    const overlay = document.createElement('div');
+    overlay.className = 'overlay';
+    overlay.innerHTML = `<span>${hearts[i % hearts.length]}</span>`;
+
+    item.appendChild(img);
+    item.appendChild(overlay);
+    grid.appendChild(item);
+  });
+
+  // Floating hearts generator
+  const container = document.getElementById('heartsContainer');
+  const floatHearts = ['❤️','💕','💖','💗','🌸','✨','💝','💓'];
+  function spawnHeart() {
+    const h = document.createElement('div');
+    h.className = 'heart-float';
+    h.textContent = floatHearts[Math.floor(Math.random() * floatHearts.length)];
+    h.style.left = Math.random() * 100 + 'vw';
+    h.style.fontSize = (0.8 + Math.random() * 1.4) + 'rem';
+    const dur = 7 + Math.random() * 8;
+    h.style.animationDuration = dur + 's';
+    h.style.animationDelay = Math.random() * 3 + 's';
+    container.appendChild(h);
+    setTimeout(() => h.remove(), (dur + 3) * 1000);
+  }
+  setInterval(spawnHeart, 600);
+  for (let i = 0; i < 12; i++) spawnHeart();
+</script>
+</body>
+</html>
